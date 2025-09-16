@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>form</class>
+ <widget class="QWidget" name="form">
+  <property name="enabled">
+   <bool>true</bool>
+  </property>
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1920</width>
+    <height>1020</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">#form{
+background: #2a1506 ;
+}</string>
+  </property>
+  <layout class="QGridLayout" name="gridLayout">
+   <item row="1" column="1">
+    <widget class="QTableWidget" name="tableWidget">
+     <property name="styleSheet">
+      <string notr="true">QTableWidget{
+	border-width: 2px ;
+	border-color: white ;
+	border-style: inset ; 
+	border-radius: 30px ;
+	background:#A38068  ;
+	color: white ;
+	font-size: 32px ;
+}
+
+QHeaderView::section {
+    background-color: #A38068  ; /* Cor de fundo do cabeçalho */
+    color: white; /* Cor do texto */
+    padding: 5px;
+    border: 1px solid white; /* Cor da borda */
+    border-radius: 10px; /* Arredonda as bordas */
+}
+
+QHeaderView{
+	font-size: 25px ;
+	font-weight: bold ;
+}
+QTableView::item:selected {
+    background-color: brown;
+    color: white;
+}
+
+</string>
+     </property>
+     <column>
+      <property name="text">
+       <string>Motivo</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>Tipo de Transação</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>Valor </string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>Data da Transação</string>
+      </property>
+     </column>
+    </widget>
+   </item>
+   <item row="0" column="1">
+    <widget class="QLineEdit" name="lineEdit">
+     <property name="styleSheet">
+      <string notr="true">border-radius: 25px ;</string>
+     </property>
+    </widget>
+   </item>
+   <item row="0" column="2">
+    <widget class="QPushButton" name="pushButton">
+     <property name="styleSheet">
+      <string notr="true">QPushButton::hover{
+background: white ;
+color: black ;
+}
+
+QPushButton{
+background: black;
+color: white ;
+
+}
+</string>
+     </property>
+     <property name="text">
+      <string>Ok</string>
+     </property>
+    </widget>
+   </item>
+   <item row="0" column="0">
+    <widget class="QLabel" name="label">
+     <property name="text">
+      <string>Filtrar mês</string>
+     </property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

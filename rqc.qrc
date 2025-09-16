@@ -1,0 +1,14 @@
+<RCC>
+    <qresource prefix="/recursos">
+        <file>WhatsApp Image 2025-02-03 at 15.44.02.jpeg</file>
+        <file>Frame 1(1).png</file>
+        <file>kamau.jpeg</file>
+        <file>ginga.gif</file>
+        <file>status.png</file>
+        <file>off.png</file>
+        <file>dropdown.png</file>
+        <file>adicionar.png</file>
+        <file>registro.png</file>
+        <file>adduser.png</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,576 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MenuKamau</class>
+ <widget class="QWidget" name="MenuKamau">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1920</width>
+    <height>1020</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">background: #A38068; </string>
+  </property>
+  <widget class="QPushButton" name="create_user">
+   <property name="geometry">
+    <rect>
+     <x>1860</x>
+     <y>10</y>
+     <width>50</width>
+     <height>50</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">border-color: white ;
+border-width: 1.5px ;
+border-style: inset ;
+border-radius: 25px ;
+color: white ;
+font-size: 32px ;
+font-weight: bold;
+image: url(:/recursos/adduser.png);
+background: black ;
+/*
+background-color:qlineargradient(
+				spread:pad,
+				x1:0, y1:0, x2:0, y2:1,
+				stop: 0 black
+				stop: 1 #a38060
+);*/</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>-4</y>
+     <width>1920</width>
+     <height>81</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>Comic Sans MS</family>
+     <pointsize>-1</pointsize>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background: #8b6154  ;
+FONT-SIZE: 50px ;
+font-weight: bold ;
+color: white ;</string>
+   </property>
+   <property name="text">
+    <string>MENU</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_2">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>940</y>
+     <width>1920</width>
+     <height>81</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>Comic Sans MS</family>
+     <pointsize>-1</pointsize>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background: #8b6154 ;
+FONT-SIZE: 50px ;
+font-weight: bold ;
+color: white ;</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_3">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>90</y>
+     <width>1331</width>
+     <height>841</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">border-width: 2px ;
+border-color: white ;
+border-style: inset ; 
+border-radius: 30px ;</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_4">
+   <property name="geometry">
+    <rect>
+     <x>470</x>
+     <y>130</y>
+     <width>551</width>
+     <height>121</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>Courier New</family>
+     <pointsize>-1</pointsize>
+     <italic>true</italic>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">font-size: 50px ;
+font-weight: bold ;
+color: white ;</string>
+   </property>
+   <property name="text">
+    <string>Kamau business</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_5">
+   <property name="geometry">
+    <rect>
+     <x>1400</x>
+     <y>240</y>
+     <width>500</width>
+     <height>500</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background:transparent;
+border-width: 2px ;
+border-color: white ;
+border-style: inset ; 
+border-radius: 30px ;</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="motivo">
+   <property name="geometry">
+    <rect>
+     <x>330</x>
+     <y>270</y>
+     <width>711</width>
+     <height>71</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>Comic Sans MS</family>
+     <pointsize>-1</pointsize>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">border-width: 2px ;
+border-color: white ;
+border-style: inset ; 
+border-radius: 30px ;
+color: white ;
+font-size: 50px ;</string>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="valor">
+   <property name="geometry">
+    <rect>
+     <x>330</x>
+     <y>390</y>
+     <width>711</width>
+     <height>71</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>Comic Sans MS</family>
+     <pointsize>-1</pointsize>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">border-width: 2px ;
+border-color: white ;
+border-style: inset ; 
+border-radius: 30px ;
+color: white ;
+font-size: 50px ;</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_6">
+   <property name="geometry">
+    <rect>
+     <x>340</x>
+     <y>230</y>
+     <width>111</width>
+     <height>21</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>Courier New</family>
+     <pointsize>-1</pointsize>
+     <italic>true</italic>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">font-size: 25px ;
+font-weight: bold ;
+color: white ;</string>
+   </property>
+   <property name="text">
+    <string>Motivo:</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_7">
+   <property name="geometry">
+    <rect>
+     <x>340</x>
+     <y>360</y>
+     <width>91</width>
+     <height>21</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>Courier New</family>
+     <pointsize>-1</pointsize>
+     <italic>true</italic>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">font-size: 25px ;
+font-weight: bold ;
+color: white ;</string>
+   </property>
+   <property name="text">
+    <string>Valor:</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_8">
+   <property name="geometry">
+    <rect>
+     <x>340</x>
+     <y>490</y>
+     <width>191</width>
+     <height>21</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>Courier New</family>
+     <pointsize>-1</pointsize>
+     <italic>true</italic>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">font-size: 25px ;
+font-weight: bold ;
+color: white ;</string>
+   </property>
+   <property name="text">
+    <string>Tipo de ação:</string>
+   </property>
+  </widget>
+  <widget class="QComboBox" name="tipo">
+   <property name="geometry">
+    <rect>
+     <x>330</x>
+     <y>520</y>
+     <width>711</width>
+     <height>71</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>Comic Sans MS</family>
+     <pointsize>-1</pointsize>
+     <bold>false</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QComboBox{
+border-width: 2px ;
+border-color: white ;
+border-style: inset ; 
+border-radius: 30px ;
+color: white ;
+font-size: 50px ;
+padding-left: 270px ;
+}
+QComboBox::down-arrow {
+    width: 12px;
+    height: 12px;
+	border-image: url(:/recursos/dropdown.png) ;
+}
+QComboBox::drop-down {
+    border: none; /* Remove borda padrão */
+    background: transparent; /* Deixa o fundo transparente */
+    width: 50px; /* Ajusta largura do botão dropdown */
+}</string>
+   </property>
+   <item>
+    <property name="text">
+     <string>Entrada</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>Saída</string>
+    </property>
+   </item>
+  </widget>
+  <widget class="QPushButton" name="pushButton">
+   <property name="geometry">
+    <rect>
+     <x>330</x>
+     <y>750</y>
+     <width>711</width>
+     <height>71</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton{border-width: 2px ;
+border-color: white ;
+border-style: inset ; 
+border-radius: 30px ;
+color: white ;
+font-size: 50px ;
+}
+
+QPushButton::hover{
+border-width: 2px ;
+border-color: white ;
+border-style: inset ; 
+border-radius: 30px ;
+color: black ;
+background-color: white ;
+font-size: 50px ;
+
+}</string>
+   </property>
+   <property name="text">
+    <string>Ok</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_9">
+   <property name="geometry">
+    <rect>
+     <x>20</x>
+     <y>960</y>
+     <width>111</width>
+     <height>51</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>Comic Sans MS</family>
+     <pointsize>-1</pointsize>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background: transparent ;
+font-size:25px ;
+font-weight:bold;
+color: white ;</string>
+   </property>
+   <property name="text">
+    <string>Conexão:</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="l_status">
+   <property name="geometry">
+    <rect>
+     <x>125</x>
+     <y>973</y>
+     <width>41</width>
+     <height>31</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background: transparent ;
+font-size:25px ;
+font-weight:bold;
+image: url(:/recursos/off.png);</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="make_registro">
+   <property name="geometry">
+    <rect>
+     <x>1800</x>
+     <y>10</y>
+     <width>50</width>
+     <height>50</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">border-color: white ;
+border-width: 1.5px ;
+border-style: inset ;
+border-radius: 25px ;
+color: white ;
+font-size: 32px ;
+font-weight: bold ;
+/*background-color:qlineargradient(
+				spread:pad,
+				x1:0, y1:0, x2:0, y2:1,
+				stop: 0 black
+				stop: 1 #a38060
+);*/
+background: black ;
+image: url(:/recursos/registro.png);</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_10">
+   <property name="geometry">
+    <rect>
+     <x>1330</x>
+     <y>440</y>
+     <width>81</width>
+     <height>51</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="Line" name="line">
+   <property name="geometry">
+    <rect>
+     <x>1335</x>
+     <y>440</y>
+     <width>70</width>
+     <height>3</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">border-width: 1px ;
+border-color: white ;
+border-style: inset ; 
+border-radius: 30px ;color: white ;</string>
+   </property>
+   <property name="orientation">
+    <enum>Qt::Horizontal</enum>
+   </property>
+  </widget>
+  <widget class="Line" name="line_2">
+   <property name="geometry">
+    <rect>
+     <x>1335</x>
+     <y>490</y>
+     <width>70</width>
+     <height>3</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">color: white ;
+border-width: 1px ;
+border-color: white ;
+border-style: inset ; 
+border-radius: 30px ;</string>
+   </property>
+   <property name="orientation">
+    <enum>Qt::Horizontal</enum>
+   </property>
+  </widget>
+  <widget class="QDateEdit" name="data">
+   <property name="geometry">
+    <rect>
+     <x>330</x>
+     <y>650</y>
+     <width>711</width>
+     <height>71</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>Comic Sans MS</family>
+     <pointsize>-1</pointsize>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">border-width: 2px ;
+border-color: white ;
+border-style: inset ; 
+border-radius: 30px ;
+color: white ;
+font-size: 50px ;
+padding-left: 230px ;</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_11">
+   <property name="geometry">
+    <rect>
+     <x>340</x>
+     <y>620</y>
+     <width>81</width>
+     <height>21</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>Courier New</family>
+     <pointsize>-1</pointsize>
+     <italic>true</italic>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">font-size: 25px ;
+font-weight: bold ;
+color: white ;</string>
+   </property>
+   <property name="text">
+    <string>Date:</string>
+   </property>
+  </widget>
+  <zorder>label</zorder>
+  <zorder>label_2</zorder>
+  <zorder>label_3</zorder>
+  <zorder>label_4</zorder>
+  <zorder>label_5</zorder>
+  <zorder>motivo</zorder>
+  <zorder>valor</zorder>
+  <zorder>label_6</zorder>
+  <zorder>label_7</zorder>
+  <zorder>label_8</zorder>
+  <zorder>tipo</zorder>
+  <zorder>pushButton</zorder>
+  <zorder>label_9</zorder>
+  <zorder>l_status</zorder>
+  <zorder>create_user</zorder>
+  <zorder>make_registro</zorder>
+  <zorder>label_10</zorder>
+  <zorder>line</zorder>
+  <zorder>line_2</zorder>
+  <zorder>data</zorder>
+  <zorder>label_11</zorder>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
